@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>التواصل | Apple Dubai Mall</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="apple">
+  <header><div class="wrap nav-bar"><a class="brand" href="index.html">Apple Dubai Mall<small>DEVICE GUIDE</small></a><nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="contact.html" aria-current="page">التواصل</a></nav></div></header>
+  <main>
+    <section class="wrap page-title"><p class="eyebrow">CONTACT</p><h1>طلب جهاز تجريبي</h1><p>نموذج تعليمي تجريبي، لا يرسل أي بيانات.</p></section>
+    <section class="wrap contact-grid">
+      <form id="form" class="panel">
+        <h2>تفاصيل الاستفسار</h2><label for="product">الجهاز</label><select id="product" required><option value="iphone" data-price="2999" data-img="phone.jpg">iPhone</option><option value="mac" data-price="4499" data-img="laptop.jpg">MacBook</option><option value="ipad" data-price="1999" data-img="tablet.jpg">iPad</option></select>
+        <label for="qty">الكمية</label><input id="qty" type="number" min="1" max="10" value="1" required>
+        <label for="name">الاسم التجريبي</label><input id="name" type="text" required minlength="2" placeholder="اسم الزائر">
+        <label for="email">البريد الإلكتروني التجريبي</label><input id="email" type="email" required placeholder="example@example.com">
+        <label for="subject">الموضوع</label><input id="subject" type="text" required value="استفسار تعليمي">
+        <label for="message">الرسالة</label><textarea id="message" rows="4" required minlength="5" placeholder="اكتب استفسارك"></textarea>
+        <button class="button primary" type="submit">إنشاء قسيمة تجريبية</button><p id="result" role="status" aria-live="polite"></p>
+      </form>
+      <div class="panel summary"><img id="preview" src="phone.jpg" alt="تصور للخيار المحدد"><div class="summary-inner"><h2 id="chosen">iPhone</h2><div class="bill"><span>سعر الوحدة الافتراضي</span><strong id="unit"></strong></div><div class="bill total"><span>الإجمالي التجريبي</span><strong id="total" aria-live="polite"></strong></div><p>لا توجد عملية دفع أو حجز حقيقي.</p></div></div>
+    </section>
+    <section class="wrap details contact-info"><h2>معلومات التواصل الرسمية</h2><p><strong>العنوان:</strong> <span dir="ltr">The Dubai Mall, Downtown Dubai, UAE</span></p><p><strong>الهاتف:</strong> <a dir="ltr" href="tel:80004449012">800 0444 9012</a></p><a class="card-link" href="https://www.apple.com/ae/retail/dubaimall/">مصدر بيانات التواصل</a></section>
+  </main>
+  <footer><div class="wrap footer"><span>Apple Dubai Mall | مشروع تعليمي مستقل وغير رسمي</span><span>صور توضيحية مولّدة · <a href="https://www.apple.com/ae/">المصدر الرسمي</a></span></div></footer>
+</body>
+</html>
